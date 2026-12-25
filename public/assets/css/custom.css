@@ -1,0 +1,102 @@
+/* File: assets/css/custom.css */
+
+/* Info box angka lebih tegas */
+.info-box .info-box-number {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.info-box .info-box-text {
+    font-size: .8rem;
+    text-transform: uppercase;
+    opacity: .9;
+}
+
+
+/* Jaga nilai pendapatan tetap satu baris di kartu dashboard. */
+.info-box .dashboard-revenue-number {
+    font-size: clamp(.11rem, 3vw, 1.25rem);
+    white-space: nowrap;
+}
+
+/* Kartu pengaturan sejajar dengan tombol aksi di bagian bawah. */
+.settings-form {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+}
+
+/* Rata kiri-kanan untuk deskripsi varietas di pop-up Info. */
+.deskripsi-varietas-justify {
+    text-align: justify !important;
+}
+
+/* Hilangkan ikon centang validasi tanpa menghilangkan panah pada dropdown. */
+.was-validated .form-control:valid {
+    background-image: none;
+}
+
+.was-validated .form-select:valid {
+    background-image: var(--bs-form-select-bg-img) !important;
+}
+
+/* Badge status musim tanam */
+.badge.bg-success { background-color: #198754 !important; }
+.badge.bg-secondary { background-color: #6c757d !important; }
+.bg-padi { background-color: #28a745 !important; }
+
+/* Sedikit jarak antar tombol aksi di tabel */
+td .btn + .btn {
+    margin-left: 2px;
+}
+
+/* Konten tabel lebih rapi saat dicetak (halaman Laporan) */
+@media print {
+    body { background: #fff !important; }
+    .card { border: none !important; box-shadow: none !important; }
+}
+
+/* Login page */
+.login-card .form-label { font-weight: 600; font-size: .875rem; }
+
+/* Active/Selected state highlight pada sidebar */
+.sidebar-menu .nav-link.active {
+    background: rgba(255, 255, 255, 0.15);
+    border-left: 4px solid rgba(255, 255, 255, 0.85);
+    box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.sidebar-menu .nav-link.active i,
+.sidebar-menu .nav-link.active p {
+    color: #fff;
+}
+
+/* Hamburger animasi (garis tiga -> X) */
+.hamburger-box {
+    display: block;
+    position: relative;
+    width: 22px;
+    height: 16px;
+}
+
+.hamburger-bar {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    transition: top .3s ease, transform .3s ease, opacity .2s ease;
+}
+
+.hamburger-bar:nth-child(1) { top: 0; }
+.hamburger-bar:nth-child(2) { top: 7px; }
+.hamburger-bar:nth-child(3) { top: 14px; }
+
+.hamburger.is-open .hamburger-bar:nth-child(1) { top: 7px; transform: rotate(45deg); }
+.hamburger.is-open .hamburger-bar:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.hamburger.is-open .hamburger-bar:nth-child(3) { top: 7px; transform: rotate(-45deg); }
+
+@media (prefers-reduced-motion: reduce) {
+    .hamburger-bar { transition: none; }
+}

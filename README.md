@@ -1,6 +1,6 @@
-# SITAMI
+# SIMUTANI
 
-SITAMI adalah aplikasi berbasis web untuk membantu pencatatan kegiatan dan keuangan pertanian. Aplikasi menyediakan pengelolaan siklus tanam, biaya, stok gudang, penjualan, laporan, serta pengaturan akun.
+SIMUTANI adalah aplikasi berbasis web untuk membantu pencatatan kegiatan dan keuangan pertanian. Aplikasi menyediakan pengelolaan siklus tanam, biaya, stok gudang, penjualan, laporan, serta pengaturan akun.
 
 ## Cara Menjalankan
 
@@ -12,7 +12,7 @@ SITAMI adalah aplikasi berbasis web untuk membantu pencatatan kegiatan dan keuan
 
 ### Instalasi dan konfigurasi
 
-1. Buka terminal pada folder proyek SITAMI.
+1. Buka terminal pada folder proyek SIMUTANI.
 2. Pasang dependensi PHP:
 
    ```bash

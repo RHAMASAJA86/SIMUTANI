@@ -74,12 +74,12 @@ SIMUTANI adalah aplikasi berbasis web untuk membantu pencatatan kegiatan dan keu
 
 ### Modul utama
 
-- **Dashboard** — ringkasan informasi aplikasi.
-- **Siklus Tanam** — pencatatan musim atau siklus tanam.
-- **Catat Biaya** — pencatatan biaya kegiatan.
-- **Stok Gudang** — pengelolaan persediaan.
-- **Penjualan** — pencatatan hasil penjualan.
-- **Laporan** — melihat rangkuman data.
-- **Profil dan Pengaturan** — mengelola profil, kata sandi, dan pengaturan keamanan.
+- **Dashboard** : ringkasan informasi aplikasi.
+- **Siklus Tanam** : pencatatan musim atau siklus tanam.
+- **Catat Biaya** : pencatatan biaya kegiatan.
+- **Stok Gudang** : pengelolaan persediaan.
+- **Penjualan** : pencatatan hasil penjualan.
+- **Laporan** : melihat rangkuman data.
+- **Profil dan Pengaturan** : mengelola profil, kata sandi, dan pengaturan keamanan.
 
 Route aplikasi dapat dilihat di `app/Config/Routes.php`.

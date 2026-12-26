@@ -4,7 +4,7 @@ use CodeIgniter\Router\RouteCollection;
 
 /** @var RouteCollection $routes */
 
-// "/" -> dashboard jika sudah login, kalau belum ke halaman login
+// jika sudah login ke dashboard, kalau belum ke halaman login
 $routes->get('/', 'Home::index');
 
 // ---------------------------------------------------------------

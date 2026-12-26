@@ -6,7 +6,7 @@ SIMUTANI adalah aplikasi berbasis web untuk membantu pencatatan kegiatan dan keu
 
 ### Persyaratan
 
-- PHP 8.2 atau lebih baru
+- PHP 8.3 atau lebih baru
 - MySQL/MariaDB dan ekstensi PHP `mysqli`
 - Composer
 
